@@ -7,13 +7,19 @@ Java solutions to Data Structures and Algorithms problems, covering multiple app
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/vaibhavdwivedi27/dsa-solutions/tree/main/0001-two-sum/) | Easy |
+| [0217-contains-duplicate](https://github.com/vaibhavdwivedi27/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [1929-concatenation-of-array](https://github.com/vaibhavdwivedi27/dsa-solutions/tree/main/1929-concatenation-of-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/vaibhavdwivedi27/dsa-solutions/tree/main/0001-two-sum/) | Easy |
+| [0217-contains-duplicate](https://github.com/vaibhavdwivedi27/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/vaibhavdwivedi27/dsa-solutions/tree/main/1929-concatenation-of-array/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0217-contains-duplicate](https://github.com/vaibhavdwivedi27/dsa-solutions/tree/main/0217-contains-duplicate/) | Easy |
 <!---LeetCode Topics End-->
